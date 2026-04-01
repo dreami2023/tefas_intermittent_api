@@ -1,22 +1,192 @@
 [
     {
-        "code": "YAS",
-        "description": "YAPI KREDİ PORTFÖY KOÇ HOLDİNG İŞTİRAK VE HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
-        "priceTRY": "14.065575",
-        "changePercentageDaily": "0.6238",
-        "changePercentage1Month": "5.628623",
-        "changePercentage3Month": "22.643728",
-        "changePercentage6Month": "38.531631",
-        "changePercentage9Month": "154.186359"
+        "code": "TTA",
+        "description": "İŞ PORTFÖY ALTIN FONU",
+        "priceTRY": "0.621140",
+        "changePercentageDaily": "0.4728",
+        "changePercentage1Month": "-12.642838",
+        "changePercentage3Months": "1.108031",
+        "changePercentage6Months": "18.158437",
+        "changePercentage12Months": "62.177546"
     },
     {
-        "code": "TTE",
-        "description": "İŞ PORTFÖY BIST TEKNOLOJİ AĞIRLIK SINIRLAMALI ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
-        "priceTRY": "0.897645",
-        "changePercentageDaily": "-0.9686",
-        "changePercentage1Month": "-0.029958",
-        "changePercentage3Month": "5.355416",
-        "changePercentage6Month": "55.548412",
-        "changePercentage9Month": "257.194872"
+        "code": "YKT",
+        "description": "YAPI KREDİ PORTFÖY ALTIN FONU",
+        "priceTRY": "0.872161",
+        "changePercentageDaily": "0.3093",
+        "changePercentage1Month": "-10.658922",
+        "changePercentage3Months": "7.505109",
+        "changePercentage6Months": "23.563205",
+        "changePercentage12Months": "68.856557"
+    },
+    {
+        "code": "GGK",
+        "description": "INVEO PORTFÖY ALTIN FON",
+        "priceTRY": "13.712908",
+        "changePercentageDaily": "0.1172",
+        "changePercentage1Month": "-10.588527",
+        "changePercentage3Months": "6.153064",
+        "changePercentage6Months": "23.297981",
+        "changePercentage12Months": "67.719016"
+    },
+    {
+        "code": "OTJ",
+        "description": "OYAK PORTFÖY KIYMETLİ MADENLER FON SEPETİ FONU",
+        "priceTRY": "7.272682",
+        "changePercentageDaily": "2.3289",
+        "changePercentage1Month": "-13.804627",
+        "changePercentage3Months": "4.543598",
+        "changePercentage6Months": "42.325357",
+        "changePercentage12Months": "105.521139"
+    },
+    {
+        "code": "ZCN",
+        "description": "ZİRAAT PORTFÖY EMTİA FON SEPETİ FONU",
+        "priceTRY": "3.669321",
+        "changePercentageDaily": "0.4432",
+        "changePercentage1Month": "-0.632791",
+        "changePercentage3Months": "11.621763",
+        "changePercentage6Months": "23.962333",
+        "changePercentage12Months": "53.688451"
+    },
+    {
+        "code": "AES",
+        "description": "AK PORTFÖY PETROL YABANCI BYF FON SEPETİ FONU",
+        "priceTRY": "0.162265",
+        "changePercentageDaily": "-0.5942",
+        "changePercentage1Month": "43.090829",
+        "changePercentage3Months": "68.674636",
+        "changePercentage6Months": "64.114571",
+        "changePercentage12Months": "72.574607"
+    },
+    {
+        "code": "IIH",
+        "description": "İSTANBUL PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+        "priceTRY": "30.499965",
+        "changePercentageDaily": "1.8080",
+        "changePercentage1Month": "-5.902128",
+        "changePercentage3Months": "10.797791",
+        "changePercentage6Months": "15.207493",
+        "changePercentage12Months": "30.346599"
+    },
+    {
+        "code": "TI2",
+        "description": "İŞ PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+        "priceTRY": "0.122160",
+        "changePercentageDaily": "0.8021",
+        "changePercentage1Month": "-5.053551",
+        "changePercentage3Months": "10.478051",
+        "changePercentage6Months": "15.098695",
+        "changePercentage12Months": "28.099997"
+    },
+    {
+        "code": "SAS",
+        "description": "AK PORTFÖY SABANCI TOPLULUĞU ŞİRKETLERİ ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+        "priceTRY": "1.535052",
+        "changePercentageDaily": "0.2426",
+        "changePercentage1Month": "-8.019692",
+        "changePercentage3Months": "7.820781",
+        "changePercentage6Months": "13.518106",
+        "changePercentage12Months": "27.176488"
+    },
+    {
+        "code": "YAS",
+        "description": "YAPI KREDİ PORTFÖY KOÇ HOLDİNG İŞTİRAK VE HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
+        "priceTRY": "14.218034",
+        "changePercentageDaily": "0.9038",
+        "changePercentage1Month": "-4.278952",
+        "changePercentage3Months": "7.206243",
+        "changePercentage6Months": "4.965767",
+        "changePercentage12Months": "18.145082"
+    },
+    {
+        "code": "TI3",
+        "description": "İŞ PORTFÖY İŞ BANKASI İŞTİRAKLERİ ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+        "priceTRY": "0.113474",
+        "changePercentageDaily": "1.1328",
+        "changePercentage1Month": "-8.120451",
+        "changePercentage3Months": "6.818160",
+        "changePercentage6Months": "6.769917",
+        "changePercentage12Months": "14.354530"
+    },
+    {
+        "code": "IVY",
+        "description": "İSTANBUL PORTFÖY BLOCKCHAIN TEKNOLOJİLERİ DEĞİŞKEN FON",
+        "priceTRY": "4.368551",
+        "changePercentageDaily": "-0.5446",
+        "changePercentage1Month": "-5.101725",
+        "changePercentage3Months": "-5.542903",
+        "changePercentage6Months": "-11.809496",
+        "changePercentage12Months": "43.033372"
+    },
+    {
+        "code": "YTD",
+        "description": "YAPI KREDİ PORTFÖY YABANCI FON SEPETİ FONU",
+        "priceTRY": "0.705110",
+        "changePercentageDaily": "1.0317",
+        "changePercentage1Month": "-9.331951",
+        "changePercentage3Months": "-10.020379",
+        "changePercentage6Months": "-1.412310",
+        "changePercentage12Months": "43.279512"
+    },
+    {
+        "code": "YAY",
+        "description": "YAPI KREDİ PORTFÖY YABANCI TEKNOLOJİ SEKTÖRÜ HİSSE SENEDİ FONU",
+        "priceTRY": "1213.837776",
+        "changePercentageDaily": "0.3206",
+        "changePercentage1Month": "-6.2760",
+        "changePercentage3Months": "-6.038216",
+        "changePercentage6Months": "4.143052",
+        "changePercentage12Months": "59.595032"
+    },
+    {
+        "code": "OJT",
+        "description": "QNB PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
+        "priceTRY": "9.036134",
+        "changePercentageDaily": "0.2630",
+        "changePercentage1Month": "-3.740934",
+        "changePercentage3Months": "-1.705391",
+        "changePercentage6Months": "2.511634",
+        "changePercentage12Months": "45.366706"
+    },
+    {
+        "code": "DBH",
+        "description": "DENİZ PORTFÖY EUROBOND (DÖVİZ) BORÇLANMA ARAÇLARI FONU",
+        "priceTRY": "0.337970",
+        "changePercentageDaily": "0.3355",
+        "changePercentage1Month": "-2.476959",
+        "changePercentage3Months": "1.037369",
+        "changePercentage6Months": "6.577487",
+        "changePercentage12Months": "24.843931"
+    },
+    {
+        "code": "TI1",
+        "description": "İŞ PORTFÖY PARA PİYASASI (TL) FONU",
+        "priceTRY": "1432.871649",
+        "changePercentageDaily": "0.1018",
+        "changePercentage1Month": "2.852015",
+        "changePercentage3Months": "9.074546",
+        "changePercentage6Months": "20.270536",
+        "changePercentage12Months": "50.123141"
+    },
+    {
+        "code": "AC4",
+        "description": "PARDUS PORTFÖY PARA PİYASASI (TL) FON",
+        "priceTRY": "3.408327",
+        "changePercentageDaily": "0.0951",
+        "changePercentage1Month": "3.091199",
+        "changePercentage3Months": "9.772061",
+        "changePercentage6Months": "21.937133",
+        "changePercentage12Months": "53.497060"
+    },
+    {
+        "code": "TZL",
+        "description": "ZİRAAT PORTFÖY PARA PİYASASI (TL) FONU",
+        "priceTRY": "0.118587",
+        "changePercentageDaily": "0.1038",
+        "changePercentage1Month": "2.971389",
+        "changePercentage3Months": "9.222282",
+        "changePercentage6Months": "20.309837",
+        "changePercentage12Months": "50.112027"
     }
 ]
